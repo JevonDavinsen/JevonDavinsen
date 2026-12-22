@@ -12,7 +12,7 @@ Computer Science (Interactive Multimedia) student at BINUS University. I move be
 
 | Project | What it is |
 | --- | --- |
-| **Brivio** | My thesis: a checklist app that learns what you bring to each activity and suggests what usually goes together (Android, web and iOS). [brivio.netlify.app](https://brivio.netlify.app) |
+| **Brivio** | My thesis: a checklist app that learns what you bring to each activity and suggests what usually goes together (Android, web and iOS). [brivio.netlify.app](https://brivio.netlify.app) · [APK & case study](https://github.com/JevonDavinsen/Brivio) |
 | **Boon's AI Agents** | Six smart tools from my internship at PT Boon Software: Excel to Symphony WMS entry, a logistics news writer, Teams email alerts, a delivery-note reader, a money tracker and an office task tracker. |
 | **Astra Otoshop B2B Mobile** | Full UI/UX revamp of a B2B ordering app in Figma, plus Satset Crew with Aspira and its admin panel. |
 | **Kantong** | A money tracker that fills itself in from payment notifications, chats, receipt screenshots and bank e-mails. Android app, web demo and Telegram bot. [kantong-app.netlify.app](https://kantong-app.netlify.app) · [code](https://github.com/JevonDavinsen/Kantong-Web) |
