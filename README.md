@@ -1,22 +1,29 @@
 # Hi, I'm Jevon 👋
 
 **Web Developer & Designer** based in Jakarta, Indonesia.
-Computer Science (Interactive Multimedia) student at BINUS University.
+Computer Science (Interactive Multimedia) student at BINUS University. I move between code, UI/UX design and automation, and I build my own apps and websites end to end.
 
 - 💼 Web Developer Intern at **PT Boon Software** (since Sep 2026)
 - 🎨 Previously UI/UX Designer Intern at **Astra Otoparts** (Feb – Jul 2026)
-- 📱 Currently building **Brivio**, my pre-thesis app
+- 📱 Finishing my thesis, **Brivio**
 - 🔍 Open to full-time, internship and freelance roles
 
 ## Featured projects
 
 | Project | What it is |
 | --- | --- |
-| **Brivio** | Smart packing checklist that learns from your habits (Android, iOS and web). Pre-thesis project. |
-| **Boon Smart Tools** | Six internal automation tools at PT Boon Software, from Excel→ASN entry to email alerts and OCR. |
-| **Astra Otoshop B2B Mobile** | Full revamp of a B2B ordering app during my Astra Otoparts internship. |
+| **Brivio** | My thesis: a checklist app that learns what you bring to each activity and suggests what usually goes together (Android, web and iOS). [brivio.netlify.app](https://brivio.netlify.app) |
+| **Boon's AI Agents** | Six smart tools from my internship at PT Boon Software: Excel to Symphony WMS entry, a logistics news writer, Teams email alerts, a delivery-note reader, a money tracker and an office task tracker. |
+| **Astra Otoshop B2B Mobile** | Full UI/UX revamp of a B2B ordering app in Figma, plus Satset Crew with Aspira and its admin panel. |
+| **Kantong** | A money tracker that fills itself in from payment notifications, chats, receipt screenshots and bank e-mails. Android app, web demo and Telegram bot. [kantong-app.netlify.app](https://kantong-app.netlify.app) |
+| **MLBB Fan Site** *(in progress)* | A fan-made Mobile Legends guide: all 134 heroes with builds, emblems and lanes, plus patch notes and tournaments. Plain HTML, CSS and JavaScript. [mlbb-fansite.vercel.app](https://mlbb-fansite.vercel.app) |
+| **Cicip** *(in progress)* | A drink menu app: swipe through a brand's menu one drink per screen, with price, size, add-ons and the nearest outlet. React + Vite, web and Android. [cicip-id.vercel.app](https://cicip-id.vercel.app) |
 
-More case studies on my portfolio 👇
+Case studies for each project are on my portfolio 👇
+
+## Tools
+
+HTML · CSS · JavaScript · React · Kotlin · Jetpack Compose · Progressive Web Apps · Figma · Axure RP · Power Automate
 
 ## Find me
 
