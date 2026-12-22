@@ -27,7 +27,7 @@ HTML · CSS · JavaScript · React · Kotlin · Jetpack Compose · Progressive W
 
 ## Find me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jevondavinsen.framer.website-111?style=flat)](https://jevondavinsen.framer.website)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jevondavinsen.vercel.app-111?style=flat)](https://jevondavinsen.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jevondavinsen-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jevondavinsen/)
 [![Instagram](https://img.shields.io/badge/Instagram-jevondavinsenn-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/jevondavinsenn)
 [![Email](https://img.shields.io/badge/Email-jepondavinsen%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:jepondavinsen@gmail.com)
