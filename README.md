@@ -5,14 +5,14 @@ Computer Science (Interactive Multimedia) student at BINUS University. I move be
 
 - 💼 Web Developer Intern at **PT Boon Software** (since Sep 2026)
 - 🎨 Previously UI/UX Designer Intern at **Astra Otoparts** (Feb – Jul 2026)
-- 📱 Finishing my thesis, **Brivio**
+- 📱 Working on my pre-thesis, **Brivio**
 - 🔍 Open to full-time, internship and freelance roles
 
 ## Featured projects
 
 | Project | What it is |
 | --- | --- |
-| **Brivio** | My thesis: a checklist app that learns what you bring to each activity and suggests what usually goes together (Android, web and iOS). [brivio.netlify.app](https://brivio.netlify.app) · [APK & thesis outline](https://github.com/JevonDavinsen/Brivio) |
+| **Brivio** | My pre-thesis: a checklist app that learns what you bring to each activity and suggests what usually goes together (Android, web and iOS). [brivio.netlify.app](https://brivio.netlify.app) · [APK & pre-thesis outline](https://github.com/JevonDavinsen/Brivio) |
 | **Boon's AI Agents** | Six smart tools from my internship at PT Boon Software: Excel to Symphony WMS entry, a logistics news writer, Teams email alerts, a delivery-note reader, a money tracker and an office task tracker. |
 | **Astra Otoshop B2B Mobile** | Full UI/UX revamp of a B2B ordering app in Figma, plus Satset Crew with Aspira and its admin panel. |
 | **Davinstore** | A game top-up shop that finds the cheapest mix of packs, with its own server, admin panel and a Mobile Legends guide. React, Node.js and Postgres. Live demo, orders are simulated. [davin-store.vercel.app](https://davin-store.vercel.app) · [code](https://github.com/JevonDavinsen/Davinstore) |
