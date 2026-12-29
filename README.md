@@ -18,7 +18,7 @@ Computer Science (Interactive Multimedia) student at BINUS University. I move be
 | **Davinstore** | A game top-up shop that finds the cheapest mix of packs, with its own server, admin panel and a Mobile Legends guide. React, Node.js and Postgres. Live demo, orders are simulated. [davin-store.vercel.app](https://davin-store.vercel.app) · [code](https://github.com/JevonDavinsen/Davinstore) |
 | **Kantong** | A money tracker that fills itself in from payment notifications, chats, receipt screenshots and bank e-mails. Android app, web demo and Telegram bot. [kantong-app.netlify.app](https://kantong-app.netlify.app) · [code](https://github.com/JevonDavinsen/Kantong-Web) |
 | **MLBB Fan Site** *(in progress)* | A fan-made Mobile Legends guide: all 134 heroes with builds, emblems and lanes, 998 skins with pictures, plus patch notes and tournaments. Plain HTML, CSS and JavaScript. [mlbb-fansite.vercel.app](https://mlbb-fansite.vercel.app) · [code](https://github.com/JevonDavinsen/MLBB-Fansite) |
-| **Cicip** *(in progress)* | A drink menu app: swipe through a brand's menu one drink per screen, with price, size, sweetness, add-ons and the nearest outlet. 41 brands, 1,654 drinks, each with its own picture. React + Vite, web and Android. [cicip-id.vercel.app](https://cicip-id.vercel.app) |
+| **Cicip** | A drink menu app: swipe through a brand's menu one drink per screen, with price, size, sweetness, add-ons and the nearest outlet. 41 brands, 1,654 drinks, each with its own picture. React + Vite, web and Android. [cicip-id.vercel.app](https://cicip-id.vercel.app) |
 
 Case studies for each project are on my portfolio 👇
 
